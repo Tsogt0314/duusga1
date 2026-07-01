@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 2220px;
+  height: 100vh;
+  background-color: skyblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scroll-container {
+  overflow: scroll;
+  width: 650px;
+  border: 2px brown solid;
+  display: flex;
+  flex-direction: row;
+}
+
+.card-container {
+  display: flex;
+  gap: 50px;
+  padding: 30px;
+  width: fit-content;
+  border: 2px yellow solid;
+  background-color: aliceblue;
+  flex-direction: row;
+}
+
+.card1,
+.card2,
+.card3 {
+  width: 300px;
+  height: 450px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.pokemon {
+  margin: auto;
+}
+
+.statsbar {
+  display: flex;
+  flex-direction: row;
+}
